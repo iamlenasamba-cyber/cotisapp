@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CotisApp - Enregistrer Paiement</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">CotisApp - Gérant</div>
+        <nav class="nav-links">
+            <a href="dashboardGerant.html">Tableau de bord</a>
+            <a href="gestionApprenant.html">Gestion Apprenants</a>
+            <a href="connexion.html" class="btn-logout">Déconnexion</a>
+        </nav>
+    </header>
+
+    <main style="display: flex; justify-content: center; align-items: center; min-height: 70vh;">
+        <div class="card" style="width: 100%; max-width: 500px; margin: 0;">
+            <div class="card-title" style="text-align: center; border: none; font-size: 1.2rem;">Enregistrer un paiement</div>
+            
+            <form action="dashboardGerant.html" method="GET">
+                <div class="form-group">
+                    <label for="apprenant">Apprenant</label>
+                    <select id="apprenant" required>
+                        <option value="">-- Choisir un apprenant --</option>
+                        <option value="1">Lena Samba</option>
+                        <option value="2">Khadija Diop</option>
+                        <option value="3">Dieynaba Lene</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="flux">Type de Cotisation</label>
+                    <select id="flux" required>
+                        <option value="hebdo">Hebdomadaire (Fixe)</option>
+                        <option value="anniv">Anniversaire (Mensuel)</option>
+                        <option value="social">Cas Social / Décès (Libre)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="somme">Montant à encaisser (F CFA)</label>
+                    <input type="number" id="somme" placeholder="Ex: 5000" required>
+                </div>
+
+                <button type="submit" class="btn-black">Valider l'encaissement</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>

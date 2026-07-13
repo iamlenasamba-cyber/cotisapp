@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CotisApp - Gérant Dashboard</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">CotisApp - Gérant</div>
+        <nav class="nav-links">
+            <a href="dashboardGerant.html">Tableau de bord</a>
+            <a href="gestionApprenant.html">Gestion Apprenants</a>
+            <a href="dashboardApprenant.html" style="color: #555;">(Vue Apprenant)</a>
+            <a href="connexion.html" class="btn-logout">Déconnexion</a>
+        </nav>
+    </header>
+
+    <main style="padding: 20px;">
+        <div class="page-header">
+            <h1 class="page-title">Suivi des cotisations de la classe</h1>
+        </div>
+
+        <div class="kpi-grid">
+            <div class="kpi-card">
+                <div class="kpi-label">Total Collecté</div>
+                <div class="kpi-val">450 000 F</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-label">Retards constatés</div>
+                <div class="kpi-val" style="color: #c84b31;">5</div>
+            </div>
+        </div>
+
+        <div class="action-bar">
+            <a href="paiement.html" class="btn-secondary">+ Saisir un paiement</a>
+            <a href="campagne.html" class="btn-secondary">+ Créer une campagne</a>
+        </div>
+
+        <div class="card">
+            <div class="card-title">Tableau Hebdomadaire (Apprenants vs Semaines)</div>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Apprenants</th>
+                            <th style="text-align: center;">S1</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Lena Samba</strong></td>
+                            <td class="cell-ok">OK</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Khadija Diop</strong></td>
+                            <td class="cell-ok">OK</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Dieynaba Lene</strong></td>
+                            <td class="cell-late">En retard</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CotisApp - Nouvelle Campagne</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">CotisApp - Gérant</div>
+        <nav class="nav-links">
+            <a href="dashboardGerant.html">Tableau de bord</a>
+            <a href="gestionApprenant.html">Gestion Apprenants</a>
+            <a href="connexion.html" class="btn-logout">Déconnexion</a>
+        </nav>
+    </header>
+
+    <main style="display: flex; justify-content: center; align-items: center; min-height: 75vh;">
+        <div class="card" style="width: 100%; max-width: 500px; margin: 0;">
+            <div class="card-title" style="text-align: center; border: none; font-size: 1.2rem;">Lancer une nouvelle campagne</div>
+            
+            <form action="dashboardGerant.html" method="GET">
+                <div class="form-group">
+                    <label for="titre_evenement">Libellé de l'événement</label>
+                    <input type="text" id="titre_evenement" placeholder="Ex: Décès Parent Apprenant X..." required>
+                </div>
+
+                <div class="form-group">
+                    <label for="type_evenement">Règle de l'événement</label>
+                    <select id="type_evenement" required>
+                        <option value="">-- Sélectionner le type --</option>
+                        <option value="anniversaire">Anniversaire (Dernière semaine du mois - Fixe)</option>
+                        <option value="deces">Cas Social / Décès (Délai 7 jours strict - Libre)</option>
+                        <option value="autre">Autre événement (Sortie, Matériel)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="montant_regle">Montant requis (F CFA)</label>
+                    <input type="number" id="montant_regle" placeholder="Laisser vide si montant libre">
+                </div>
+
+                <div class="form-group">
+                    <label for="date_butoir">Date limite de rigueur</label>
+                    <input type="date" id="date_butoir">
+                </div>
+
+                <button type="submit" class="btn-black">Ouvrir la collecte</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>

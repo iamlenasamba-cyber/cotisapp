@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CotisApp - Gestion des Apprenants</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">CotisApp - Gérant</div>
+        <nav class="nav-links">
+            <a href="dashboardGerant.html">Tableau de bord</a>
+            <a href="gestionApprenant.html">Gestion Apprenants</a>
+            <a href="connexion.html" class="btn-logout">Déconnexion</a>
+        </nav>
+    </header>
+
+    <main style="padding: 20px;">
+        <div class="page-header">
+            <h1 class="page-title">Gestion des Apprenants</h1>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px;">
+            <div class="card" style="height: fit-content;">
+                <div class="card-title">Ajouter un apprenant</div>
+                <form action="gestionApprenant.html" method="POST" style="margin-bottom: 25px;">
+                    <div class="form-group">
+                        <label for="nom_nouvel">Nom Complet</label>
+                        <input type="text" id="nom_nouvel" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email_nouvel">Adresse Email</label>
+                        <input type="email" id="email_nouvel" required>
+                    </div>
+                    <button type="submit" class="btn-black">Ajouter à la classe</button>
+                </form>
+
+                <div class="card-title" style="border-top: 1px solid #000; padding-top: 15px;">Import groupé via Excel / CSV</div>
+                <form action="gestionApprenant.html" method="POST" enctype="multipart/form-data">
+                    <div class="form-group">
+                        <input type="file" id="fichier_classe" required style="border: 1px dashed #000; padding: 10px;">
+                    </div>
+                    <button type="submit" class="btn-black" style="background-color: #333;">Importer la liste</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <div class="card-title">Effectif de la classe (3 apprenants)</div>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nom Complet</th>
+                                <th>Email</th>
+                                <th style="text-align: center;">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Lena Samba</strong></td><td>lena@mail.com</td><td style="text-align: center;"><a href="#" style="color: #c84b31; font-weight: 600;">Supprimer</a></td></tr>
+                            <tr><td><strong>Khadija Diop</strong></td><td>Khadija@mail.com</td><td style="text-align: center;"><a href="#" style="color: #c84b31; font-weight: 600;">Supprimer</a></td></tr>
+                            <tr><td><strong>Dieynaba lene</strong></td><td>Dieyna@mail.com</td><td style="text-align: center;"><a href="#" style="color: #c84b31; font-weight: 600;">Supprimer</a></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
